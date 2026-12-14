@@ -1,0 +1,7 @@
+jupyterlab>=4,<5
+matplotlib>=3.8,<4
+requests>=2.32,<3
+tiktoken>=0.8,<1
+torch>=2.6,<3
+tqdm>=4.66,<5
+llm-from-scratch[pretrained] @ https://github.com/bajrang-dev/llm_from_scratch/archive/4fb055c7d998754c7bad3e694d18f6c3dbf2fe88.zip

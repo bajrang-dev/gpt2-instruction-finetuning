@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+
+gpt2/
+checkpoints/
+*.pt
+*.pth
+instruction-data.json
+instruction-data-with-response.json
+loss-plot.pdf
